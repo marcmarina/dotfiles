@@ -73,7 +73,7 @@ vim.opt.scrolloff = 10
 --  See `:help vim.keymap.set()`
 
 -- Paste without yanking
-vim.keymap.set("v", "p", '"_dP', {
+vim.keymap.set("x", "p", "P", {
   desc = "[P]aste without yanking",
   silent = true,
 })
